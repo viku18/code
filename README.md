@@ -1,6 +1,6 @@
 # code
 
-Source code accompanying the GPU-accelerated WCET analysis work at TU Dresden.
+Source code accompanying the GPU-accelerated WCET analysis and MLWCET for MCS work at TU Dresden.
 
 This repository contains the implementation, CUDA sample baselines, and
 experimental artifacts used in the paper / thesis on **Worst-Case Execution
