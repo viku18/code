@@ -1,0 +1,17 @@
+static int  zero = 0;
+static int  one = 1;
+static unsigned int  uzero = 0;
+static unsigned int  uone = 1;
+static char  czero=0;
+static char  cone=1;
+static int  array_index = 248;
+static int  small_int = 7;
+static int  minus2 = -2;
+struct {unsigned long l,r;} my_struct1, my_struct2;
+static short  array_0[256];
+static unsigned char  var_1;
+static unsigned long  var_2;
+static unsigned char  var_3;
+static unsigned char  var_4;
+static unsigned char  var_5;
+static unsigned int  array_6[256];

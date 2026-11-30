@@ -1,0 +1,75 @@
+{
+  "num_variables": {
+    "min": 3,
+    "max": 7
+  },
+  "num_operations": {
+    "min": 1,
+    "max": 30
+  },
+  "relative_variation": 4,
+  "absolute_variation": 0.8,
+  "types": [
+    ["int", "n", 20],
+    ["unsigned int", "n", 1],
+    ["signed char", "n", 1],
+    ["unsigned char", "n", 1],
+    ["long", "n", 10],
+    ["unsigned long", "n", 10],
+    ["short", "n", 1],
+    ["unsigned short", "n", 1],
+    ["int", "a", 1]
+  ],
+  "access_type": [
+    ["", "normal", 70],
+    ["", "immut", 2],
+    ["", "array", 5],
+    ["", "array_immut", 2]
+  ],
+  "operations": [
+    ["~", "l", 3],
+    ["|", "b", 3],
+    ["&", "b", 3],
+    ["^", "b", 3],
+    [">>", "cb", 10],
+    ["<<", "cb", 10],
+    ["==", "cb", 10],
+    [">", "cb", 10],
+    ["<", "cb", 1],
+    ["++", "il", 10],
+    ["--", "il", 5],
+    ["", "l", 5],
+    ["*", "b", 80],
+    ["+", "b", 80],
+    ["-", "b", 80],
+    ["%", "b", 80],
+    ["-", "l", 5],
+    ["?", "t", 1],
+    ["", "sa", 1]
+ ],    
+
+  "if_per_line": 0.4,
+  "if_min_lines": 1,
+  "if_max_lines": 40,
+  "if_conditions": [
+    ["uzero == uzero", "", 1],
+    ["uzero != uone", "", 1],
+    ["uzero <= uone", "", 1],
+    ["uone >= uzero", "", 1],
+    ["uzero < uone", "", 1],
+    ["uone > uzero", "", 1],
+    ["uone", "", 1],
+    ["zero == zero", "", 1],
+    ["zero != one", "", 1],
+    ["zero <= one", "", 1],
+    ["one >= zero", "", 1],
+    ["zero < one", "", 1],
+    ["minus2 < -1", "", 1],
+    ["one > zero", "", 1],
+    ["one", "", 1],
+    ["-one < 0", "", 1],
+    ["minus2 < 0", "", 1],
+    ["!czero", "", 1],
+    ["cone", "", 1]
+  ]
+}
