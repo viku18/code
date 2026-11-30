@@ -1,3 +1,4 @@
+GPU_WCET/code/Samples/4_CUDA_Libraries/conjugateGradientCudaGraphs/conjugateGradientCudaGraphs filter=lfs diff=lfs merge=lfs -text
 /GPU_WCET/code/Samples/4_CUDA_Libraries/conjugateGradient/conjugateGradient filter=lfs diff=lfs merge=lfs -text
 /GPU_WCET/code/Samples/4_CUDA_Libraries/conjugateGradientCudaGraphs/conjugateGradientCudaGraphs filter=lfs diff=lfs merge=lfs -text
 /GPU_WCET/code/rtx_code/Samples/4_CUDA_Libraries/conjugateGradient/conjugateGradient filter=lfs diff=lfs merge=lfs -text

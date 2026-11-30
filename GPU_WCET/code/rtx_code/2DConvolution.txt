@@ -1,0 +1,372 @@
+==PROF== Connected to process 116469 (/home/vikash/polybenchGpu/CUDA/2DCONV/2DConvolution.exe)
+==PROF== Profiling "convolution2D_kernel" - 0: 0%
+==WARNING== Backing up device memory in system memory. Kernel replay might be slow. Consider using "--replay-mode application" to avoid memory save-and-restore.
+
+==WARNING== Backing up device memory in system memory. Kernel replay might be slow. Consider using "--replay-mode application" to avoid memory save-and-restore.
+....50%....100% - 1 pass
+
+==ERROR== LaunchFailed
+
+==ERROR== LaunchFailed
+==PROF== Trying to shutdown target application
+==ERROR== The application returned an error code (9).
+==ERROR== An error occurred while trying to profile.
+[116469] 2DConvolution.exe@127.0.0.1
+  convolution2D_kernel(int, int, float *, float *), 2023-Mar-24 15:48:13, Context 1, Stream 7
+    Section: Command line profiler metrics
+    ---------------------------------------------------------------------- --------------- ------------------------------
+    dram__bytes_read.sum                                                              byte                        (!) nan
+    dram__bytes_read.sum.per_second                                            byte/second                        (!) nan
+    dram__bytes_write.sum                                                             byte                        (!) nan
+    dram__bytes_write.sum.per_second                                           byte/second                        (!) nan
+    dram__sectors_read.sum                                                          sector                        (!) nan
+    dram__sectors_write.sum                                                         sector                        (!) nan
+    dram__throughput.avg.pct_of_peak_sustained_elapsed                                   %                        (!) nan
+    l1tex__average_t_sectors_per_request_pipe_lsu_mem_global_op_ld.ratio    sector/request                        (!) nan
+    l1tex__average_t_sectors_per_request_pipe_lsu_mem_global_op_st.ratio    sector/request                        (!) nan
+    l1tex__average_t_sectors_per_request_pipe_lsu_mem_local_op_ld.ratio     sector/request                        (!) nan
+    l1tex__average_t_sectors_per_request_pipe_lsu_mem_local_op_st.ratio     sector/request                        (!) nan
+    l1tex__data_pipe_lsu_wavefronts_mem_shared.avg.pct_of_peak_sustained_e               %                        (!) nan
+    lapsed                                                                                                               
+    l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum                                                          (!) nan
+    l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum.per_second                                               (!) nan
+    l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum                                                          (!) nan
+    l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum.per_second                                               (!) nan
+    l1tex__f_tex2sm_cycles_active.avg.pct_of_peak_sustained_elapsed                      %                        (!) nan
+    l1tex__lsu_writeback_active.avg.pct_of_peak_sustained_active                         %                        (!) nan
+    l1tex__t_bytes_pipe_lsu_mem_global_op_ld.sum.per_second                    byte/second                        (!) nan
+    l1tex__t_bytes_pipe_lsu_mem_global_op_st.sum.per_second                    byte/second                        (!) nan
+    l1tex__t_bytes_pipe_lsu_mem_local_op_ld.sum.per_second                     byte/second                        (!) nan
+    l1tex__t_requests_pipe_lsu_mem_global_op_atom.sum                              request                        (!) nan
+    l1tex__t_requests_pipe_lsu_mem_global_op_ld.sum                                request                        (!) nan
+    l1tex__t_requests_pipe_lsu_mem_global_op_red.sum                               request                        (!) nan
+    l1tex__t_requests_pipe_lsu_mem_global_op_st.sum                                request                        (!) nan
+    l1tex__t_requests_pipe_lsu_mem_local_op_ld.sum                                 request                        (!) nan
+    l1tex__t_requests_pipe_lsu_mem_local_op_st.sum                                 request                        (!) nan
+    l1tex__t_requests_pipe_tex_mem_surface_op_atom.sum                             request                        (!) nan
+    l1tex__t_requests_pipe_tex_mem_surface_op_ld.sum                               request                        (!) nan
+    l1tex__t_requests_pipe_tex_mem_surface_op_red.sum                              request                        (!) nan
+    l1tex__t_requests_pipe_tex_mem_surface_op_st.sum                               request                        (!) nan
+    l1tex__t_requests_pipe_tex_mem_texture.sum                                     request                        (!) nan
+    l1tex__t_sector_hit_rate.pct                                                         %                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_global_op_atom.sum                                sector                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_global_op_atom_lookup_hit.sum                     sector                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_global_op_ld.sum                                  sector                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_global_op_ld_lookup_hit.sum                       sector                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_global_op_red.sum                                 sector                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_global_op_red_lookup_hit.sum                      sector                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_global_op_st.sum                                  sector                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_global_op_st_lookup_hit.sum                       sector                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum                                   sector                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum                                   sector                        (!) nan
+    l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum.per_second                 sector/second                        (!) nan
+    l1tex__t_set_accesses_pipe_lsu_mem_global_op_atom.sum                                                         (!) nan
+    l1tex__t_set_accesses_pipe_lsu_mem_global_op_red.sum                                                          (!) nan
+    l1tex__tex_writeback_active.avg.pct_of_peak_sustained_active                         %                        (!) nan
+    l1tex__texin_sm2tex_req_cycles_active.avg.pct_of_peak_sustained_elapse               %                        (!) nan
+    d                                                                                                                    
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_global_op_atom.sum                   byte                            nan
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_global_op_ld.sum                     byte                            nan
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_global_op_st.sum                     byte                            nan
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_local_op_ld.sum                      byte                            nan
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_local_op_st.sum                      byte                            nan
+    lts__t_bytes_equiv_l1sectormiss_pipe_tex_mem_surface_op_ld.sum                    byte                            nan
+    lts__t_bytes_equiv_l1sectormiss_pipe_tex_mem_surface_op_st.sum                    byte                            nan
+    lts__t_sector_hit_rate.pct                                                           %                        (!) nan
+    lts__t_sector_op_read_hit_rate.pct                                                   %                        (!) nan
+    lts__t_sector_op_write_hit_rate.pct                                                  %                        (!) nan
+    lts__t_sectors.avg.pct_of_peak_sustained_elapsed                                     %                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_read.sum                                      sector                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_read.sum.per_second                    sector/second                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_write.sum                                     sector                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_write.sum.per_second                   sector/second                        (!) nan
+    lts__t_sectors_op_atom.sum                                                      sector                        (!) nan
+    lts__t_sectors_op_atom.sum.per_second                                    sector/second                        (!) nan
+    lts__t_sectors_op_read.sum                                                      sector                        (!) nan
+    lts__t_sectors_op_read.sum.per_second                                    sector/second                        (!) nan
+    lts__t_sectors_op_red.sum                                                       sector                        (!) nan
+    lts__t_sectors_op_red.sum.per_second                                     sector/second                        (!) nan
+    lts__t_sectors_op_write.sum                                                     sector                        (!) nan
+    lts__t_sectors_op_write.sum.per_second                                   sector/second                        (!) nan
+    lts__t_sectors_srcunit_tex_op_read.sum                                          sector                        (!) nan
+    lts__t_sectors_srcunit_tex_op_read.sum.per_second                        sector/second                        (!) nan
+    lts__t_sectors_srcunit_tex_op_write.sum                                         sector                        (!) nan
+    lts__t_sectors_srcunit_tex_op_write.sum.per_second                       sector/second                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_read.avg                                      sector                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_read.max                                      sector                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_read.min                                      sector                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_read.sum                                      sector                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_write.avg                                     sector                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_write.max                                     sector                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_write.min                                     sector                        (!) nan
+    lts__t_sectors_aperture_sysmem_op_write.sum                                     sector                        (!) nan
+    sm__mio2rf_writeback_active.avg.pct_of_peak_sustained_elapsed                        %                        (!) nan
+    sm__pipe_tensor_op_hmma_cycles_active.avg.pct_of_peak_sustained_active               %                        (!) nan
+    sm__pipe_tensor_op_imma_cycles_active.avg.pct_of_peak_sustained_active               %                        (!) nan
+    sm__warps_active.avg.pct_of_peak_sustained_active                                    %                        (!) nan
+    smsp__average_inst_executed_per_warp.ratio                                   inst/warp                           0.08
+    smsp__cycles_active.avg.pct_of_peak_sustained_elapsed                                %                        (!) nan
+    smsp__inst_executed.avg.per_cycle_active                                    inst/cycle                              4
+    smsp__inst_executed.sum                                                           inst                              4
+    smsp__inst_executed_op_global_ld.sum                                              inst                              4
+    smsp__inst_executed_op_global_red.sum                                             inst                              4
+    smsp__inst_executed_op_global_st.sum                                              inst                              4
+    smsp__inst_executed_op_local_ld.sum                                               inst                              4
+    smsp__inst_executed_op_local_st.sum                                               inst                              4
+    smsp__inst_executed_op_shared_atom.sum                                            inst                              5
+    smsp__inst_executed_op_shared_atom_dot_alu.sum                                    inst                              4
+    smsp__inst_executed_op_shared_atom_dot_cas.sum                                    inst                              4
+    smsp__inst_executed_op_shared_ld.sum                                              inst                              4
+    smsp__inst_executed_op_shared_st.sum                                              inst                              4
+    smsp__inst_executed_op_surface_atom.sum                                           inst                              5
+    smsp__inst_executed_op_surface_ld.sum                                             inst                              4
+    smsp__inst_executed_op_surface_red.sum                                            inst                              4
+    smsp__inst_executed_op_surface_st.sum                                             inst                              4
+    smsp__inst_executed_op_texture.sum                                                inst                              4
+    smsp__inst_executed_pipe_cbu.sum                                                  inst                              4
+    smsp__inst_executed_pipe_fp16.avg.pct_of_peak_sustained_active                                                (!) n/a
+    smsp__inst_executed_pipe_fp64.avg.pct_of_peak_sustained_active                       %                           1280
+    smsp__inst_executed_pipe_lsu.avg.pct_of_peak_sustained_active                        %                          62.50
+    smsp__inst_executed_pipe_tex.avg.pct_of_peak_sustained_active                        %                           1280
+    smsp__inst_executed_pipe_xu.avg.pct_of_peak_sustained_active                         %                            250
+    smsp__inst_issued.avg.per_cycle_active                                      inst/cycle                             32
+    smsp__inst_issued.sum                                                             inst                              4
+    smsp__issue_active.avg.pct_of_peak_sustained_active                                  %                            400
+    smsp__pipe_fma_cycles_active.avg.pct_of_peak_sustained_active                        %                            150
+    smsp__sass_average_branch_targets_threads_uniform.pct                                %                        1371.43
+    smsp__sass_average_data_bytes_per_sector_mem_global_op_ld.pct                        %                             75
+    smsp__sass_average_data_bytes_per_sector_mem_global_op_st.pct                        %                              2
+    smsp__sass_average_data_bytes_per_wavefront_mem_shared.pct                           %                          18.75
+    smsp__sass_inst_executed_op_global_atom.sum                                       inst                             48
+    smsp__sass_thread_inst_execute_op_dmul_pred_on.sum                                                            (!) n/a
+    smsp__sass_thread_inst_executed_op_control_pred_on.sum                            inst                             48
+    smsp__sass_thread_inst_executed_op_conversion_pred_on.sum                         inst                             48
+    smsp__sass_thread_inst_executed_op_dadd_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_dfma_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_dmul_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_fadd_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_ffma_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_fmul_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_fp16_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_fp32_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_fp64_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_hadd_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_hfma_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_hmul_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_op_integer_pred_on.sum                            inst                             48
+    smsp__sass_thread_inst_executed_op_inter_thread_communication_pred_on.            inst                             48
+    sum                                                                                                                  
+    smsp__sass_thread_inst_executed_op_memory_pred_on.sum                             inst                             48
+    smsp__sass_thread_inst_executed_op_misc_pred_on.sum                               inst                             48
+    smsp__sass_thread_inst_executed_ops_dadd_dmul_dfma_pred_on.avg.pct_of_               %                           3.12
+    peak_sustained_elapsed                                                                                               
+    smsp__sass_thread_inst_executed_ops_fadd_fmul_ffma_pred_on.avg.pct_of_               %                        8972.43
+    peak_sustained_elapsed                                                                                               
+    smsp__sass_thread_inst_executed_ops_hadd_hmul_hfma_pred_on.avg.pct_of_               %                          10.69
+    peak_sustained_elapsed                                                                                               
+    smsp__thread_inst_executed_per_inst_executed.pct                                     %                          29.98
+    smsp__thread_inst_executed_per_inst_executed.ratio                                                               5.12
+    smsp__warp_issue_stalled_barrier_per_warp_active.pct                                 %                            512
+    smsp__warp_issue_stalled_dispatch_stall_per_warp_active.pct                          %                          29.98
+    smsp__warp_issue_stalled_drain_per_warp_active.pct                                   %                            512
+    smsp__warp_issue_stalled_imc_miss_per_warp_active.pct                                %                          29.98
+    smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct                         %                            612
+    smsp__warp_issue_stalled_math_pipe_throttle_per_warp_active.pct                      %                              1
+    smsp__warp_issue_stalled_membar_per_warp_active.pct                                  %                            612
+    smsp__warp_issue_stalled_mio_throttle_per_warp_active.pct                            %                            101
+    smsp__warp_issue_stalled_misc_per_warp_active.pct                                    %                              1
+    smsp__warp_issue_stalled_no_instruction_per_warp_active.pct                          %                            101
+    smsp__warp_issue_stalled_not_selected_per_warp_active.pct                            %                              1
+    smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct                        %                            101
+    smsp__warp_issue_stalled_sleeping_per_warp_active.pct                                %                              1
+    smsp__warp_issue_stalled_tex_throttle_per_warp_active.pct                            %                            101
+    smsp__warp_issue_stalled_wait_per_warp_active.pct                                    %                              1
+    smsp__warps_eligible.sum.per_cycle_active                                         warp                           1.01
+    ---------------------------------------------------------------------- --------------- ------------------------------
+
+==PROF== Connected to process 118840 (/home/vikash/polybenchGpu/CUDA/2DCONV/2DConvolution.exe)
+==PROF== Profiling "convolution2D_kernel" - 0: 0%
+==WARNING== Backing up device memory in system memory. Kernel replay might be slow. Consider using "--replay-mode application" to avoid memory save-and-restore.
+
+==WARNING== Backing up device memory in system memory. Kernel replay might be slow. Consider using "--replay-mode application" to avoid memory save-and-restore.
+....50%....100% - 15 passes
+setting device 0 with name NVIDIA A40
+GPU Time in seconds:
+1.488634
+CPU Time in seconds:
+0.035739
+Non-Matching CPU-GPU Outputs Beyond Error Threshold of 0.05 Percent: 0
+==PROF== Disconnected from process 118840
+[118840] 2DConvolution.exe@127.0.0.1
+  convolution2D_kernel(int, int, float *, float *), 2023-Mar-24 18:38:39, Context 1, Stream 7
+    Section: Command line profiler metrics
+    ---------------------------------------------------------------------- --------------- ------------------------------
+    dram__bytes_read.sum                                                             Mbyte                          73.21
+    dram__bytes_read.sum.per_second                                           Gbyte/second                         317.41
+    dram__bytes_write.sum                                                            Mbyte                          76.24
+    dram__bytes_write.sum.per_second                                          Gbyte/second                         330.56
+    dram__sectors_read.sum                                                          sector                        2287908
+    dram__sectors_write.sum                                                         sector                        2382648
+    dram__throughput.avg.pct_of_peak_sustained_elapsed                                   %                          93.58
+    l1tex__average_t_sectors_per_request_pipe_lsu_mem_global_op_ld.ratio    sector/request                           4.66
+    l1tex__average_t_sectors_per_request_pipe_lsu_mem_global_op_st.ratio    sector/request                              4
+    l1tex__average_t_sectors_per_request_pipe_lsu_mem_local_op_ld.ratio     sector/request                              0
+    l1tex__average_t_sectors_per_request_pipe_lsu_mem_local_op_st.ratio     sector/request                              0
+    l1tex__data_pipe_lsu_wavefronts_mem_shared.avg.pct_of_peak_sustained_e               %                           4.18
+    lapsed                                                                                                               
+    l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum                                                                0
+    l1tex__data_pipe_lsu_wavefronts_mem_shared_op_ld.sum.per_second                                                     0
+    l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum                                                                0
+    l1tex__data_pipe_lsu_wavefronts_mem_shared_op_st.sum.per_second                                                     0
+    l1tex__f_tex2sm_cycles_active.avg.pct_of_peak_sustained_elapsed                      %                              0
+    l1tex__lsu_writeback_active.avg.pct_of_peak_sustained_active                         %                          24.04
+    l1tex__t_bytes_pipe_lsu_mem_global_op_ld.sum.per_second                   Tbyte/second                           3.05
+    l1tex__t_bytes_pipe_lsu_mem_global_op_st.sum.per_second                   Gbyte/second                         290.81
+    l1tex__t_bytes_pipe_lsu_mem_local_op_ld.sum.per_second                     byte/second                              0
+    l1tex__t_requests_pipe_lsu_mem_global_op_atom.sum                              request                              0
+    l1tex__t_requests_pipe_lsu_mem_global_op_ld.sum                                request                        4716288
+    l1tex__t_requests_pipe_lsu_mem_global_op_red.sum                               request                              0
+    l1tex__t_requests_pipe_lsu_mem_global_op_st.sum                                request                         524032
+    l1tex__t_requests_pipe_lsu_mem_local_op_ld.sum                                 request                              0
+    l1tex__t_requests_pipe_lsu_mem_local_op_st.sum                                 request                              0
+    l1tex__t_requests_pipe_tex_mem_surface_op_atom.sum                             request                              0
+    l1tex__t_requests_pipe_tex_mem_surface_op_ld.sum                               request                              0
+    l1tex__t_requests_pipe_tex_mem_surface_op_red.sum                              request                              0
+    l1tex__t_requests_pipe_tex_mem_surface_op_st.sum                               request                              0
+    l1tex__t_requests_pipe_tex_mem_texture.sum                                     request                              0
+    l1tex__t_sector_hit_rate.pct                                                         %                          75.52
+    l1tex__t_sectors_pipe_lsu_mem_global_op_atom.sum                                sector                              0
+    l1tex__t_sectors_pipe_lsu_mem_global_op_atom_lookup_hit.sum                     sector                              0
+    l1tex__t_sectors_pipe_lsu_mem_global_op_ld.sum                                  sector                       21984487
+    l1tex__t_sectors_pipe_lsu_mem_global_op_ld_lookup_hit.sum                       sector                       18189116
+    l1tex__t_sectors_pipe_lsu_mem_global_op_red.sum                                 sector                              0
+    l1tex__t_sectors_pipe_lsu_mem_global_op_red_lookup_hit.sum                      sector                              0
+    l1tex__t_sectors_pipe_lsu_mem_global_op_st.sum                                  sector                        2096128
+    l1tex__t_sectors_pipe_lsu_mem_global_op_st_lookup_hit.sum                       sector                              0
+    l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum                                   sector                              0
+    l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum                                   sector                              0
+    l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum.per_second                 sector/second                              0
+    l1tex__t_set_accesses_pipe_lsu_mem_global_op_atom.sum                                                               0
+    l1tex__t_set_accesses_pipe_lsu_mem_global_op_red.sum                                                                0
+    l1tex__tex_writeback_active.avg.pct_of_peak_sustained_active                         %                              0
+    l1tex__texin_sm2tex_req_cycles_active.avg.pct_of_peak_sustained_elapse               %                           0.00
+    d                                                                                                                    
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_global_op_atom.sum                   byte                              0
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_global_op_ld.sum                    Mbyte                         121.45
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_global_op_st.sum                    Mbyte                          67.08
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_local_op_ld.sum                      byte                              0
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_local_op_st.sum                      byte                              0
+    lts__t_bytes_equiv_l1sectormiss_pipe_tex_mem_surface_op_ld.sum                    byte                              0
+    lts__t_bytes_equiv_l1sectormiss_pipe_tex_mem_surface_op_st.sum                    byte                              0
+    lts__t_sector_hit_rate.pct                                                           %                          64.35
+    lts__t_sector_op_read_hit_rate.pct                                                   %                          44.77
+    lts__t_sector_op_write_hit_rate.pct                                                  %                          99.63
+    lts__t_sectors.avg.pct_of_peak_sustained_elapsed                                     %                          43.53
+    lts__t_sectors_aperture_sysmem_op_read.sum                                      sector                             46
+    lts__t_sectors_aperture_sysmem_op_read.sum.per_second                   sector/msecond                         199.43
+    lts__t_sectors_aperture_sysmem_op_write.sum                                     sector                              7
+    lts__t_sectors_aperture_sysmem_op_write.sum.per_second                  sector/msecond                          30.35
+    lts__t_sectors_op_atom.sum                                                      sector                              0
+    lts__t_sectors_op_atom.sum.per_second                                    sector/second                              0
+    lts__t_sectors_op_read.sum                                                      sector                        3795645
+    lts__t_sectors_op_read.sum.per_second                                   sector/nsecond                          16.46
+    lts__t_sectors_op_red.sum                                                       sector                              0
+    lts__t_sectors_op_red.sum.per_second                                     sector/second                              0
+    lts__t_sectors_op_write.sum                                                     sector                        2103989
+    lts__t_sectors_op_write.sum.per_second                                  sector/nsecond                           9.12
+    lts__t_sectors_srcunit_tex_op_read.sum                                          sector                        3792297
+    lts__t_sectors_srcunit_tex_op_read.sum.per_second                       sector/nsecond                          16.44
+    lts__t_sectors_srcunit_tex_op_write.sum                                         sector                        2096128
+    lts__t_sectors_srcunit_tex_op_write.sum.per_second                      sector/nsecond                           9.09
+    lts__t_sectors_aperture_sysmem_op_read.avg                                      sector                           0.96
+    lts__t_sectors_aperture_sysmem_op_read.max                                      sector                             46
+    lts__t_sectors_aperture_sysmem_op_read.min                                      sector                              0
+    lts__t_sectors_aperture_sysmem_op_read.sum                                      sector                             46
+    lts__t_sectors_aperture_sysmem_op_write.avg                                     sector                           0.15
+    lts__t_sectors_aperture_sysmem_op_write.max                                     sector                              4
+    lts__t_sectors_aperture_sysmem_op_write.min                                     sector                              0
+    lts__t_sectors_aperture_sysmem_op_write.sum                                     sector                              7
+    sm__mio2rf_writeback_active.avg.pct_of_peak_sustained_elapsed                        %                          13.58
+    sm__pipe_tensor_op_hmma_cycles_active.avg.pct_of_peak_sustained_active               %                              0
+    sm__pipe_tensor_op_imma_cycles_active.avg.pct_of_peak_sustained_active               %                              0
+    sm__warps_active.avg.pct_of_peak_sustained_active                                    %                          78.99
+    smsp__average_inst_executed_per_warp.ratio                                   inst/warp                          42.99
+    smsp__cycles_active.avg.pct_of_peak_sustained_elapsed                                %                          99.23
+    smsp__inst_executed.avg.per_cycle_active                                    inst/cycle                           0.23
+    smsp__inst_executed.sum                                                           inst                       22537472
+    smsp__inst_executed_op_global_ld.sum                                              inst                        4716288
+    smsp__inst_executed_op_global_red.sum                                             inst                              0
+    smsp__inst_executed_op_global_st.sum                                              inst                         524032
+    smsp__inst_executed_op_local_ld.sum                                               inst                              0
+    smsp__inst_executed_op_local_st.sum                                               inst                              0
+    smsp__inst_executed_op_shared_atom.sum                                            inst                              0
+    smsp__inst_executed_op_shared_atom_dot_alu.sum                                    inst                              0
+    smsp__inst_executed_op_shared_atom_dot_cas.sum                                    inst                              0
+    smsp__inst_executed_op_shared_ld.sum                                              inst                              0
+    smsp__inst_executed_op_shared_st.sum                                              inst                              0
+    smsp__inst_executed_op_surface_atom.sum                                           inst                              0
+    smsp__inst_executed_op_surface_ld.sum                                             inst                              0
+    smsp__inst_executed_op_surface_red.sum                                            inst                              0
+    smsp__inst_executed_op_surface_st.sum                                             inst                              0
+    smsp__inst_executed_op_texture.sum                                                inst                              0
+    smsp__inst_executed_pipe_cbu.sum                                                  inst                        1048320
+    smsp__inst_executed_pipe_fp16.avg.pct_of_peak_sustained_active                                                (!) n/a
+    smsp__inst_executed_pipe_fp64.avg.pct_of_peak_sustained_active                       %                              0
+    smsp__inst_executed_pipe_lsu.avg.pct_of_peak_sustained_active                        %                          12.63
+    smsp__inst_executed_pipe_tex.avg.pct_of_peak_sustained_active                        %                              0
+    smsp__inst_executed_pipe_xu.avg.pct_of_peak_sustained_active                         %                              0
+    smsp__inst_issued.avg.per_cycle_active                                      inst/cycle                           0.23
+    smsp__inst_issued.sum                                                             inst                       22564742
+    smsp__issue_active.avg.pct_of_peak_sustained_active                                  %                          22.66
+    smsp__pipe_fma_cycles_active.avg.pct_of_peak_sustained_active                        %                           8.94
+    smsp__sass_average_branch_targets_threads_uniform.pct                                %                              0
+    smsp__sass_average_data_bytes_per_sector_mem_global_op_ld.pct                        %                          85.77
+    smsp__sass_average_data_bytes_per_sector_mem_global_op_st.pct                        %                          99.95
+    smsp__sass_average_data_bytes_per_wavefront_mem_shared.pct                           %                              0
+    smsp__sass_inst_executed_op_global_atom.sum                                       inst                              0
+    smsp__sass_thread_inst_execute_op_dmul_pred_on.sum                                                            (!) n/a
+    smsp__sass_thread_inst_executed_op_control_pred_on.sum                            inst                       16777216
+    smsp__sass_thread_inst_executed_op_conversion_pred_on.sum                         inst                              0
+    smsp__sass_thread_inst_executed_op_dadd_pred_on.sum                               inst                              0
+    smsp__sass_thread_inst_executed_op_dfma_pred_on.sum                               inst                              0
+    smsp__sass_thread_inst_executed_op_dmul_pred_on.sum                               inst                              0
+    smsp__sass_thread_inst_executed_op_fadd_pred_on.sum                               inst                              0
+    smsp__sass_thread_inst_executed_op_ffma_pred_on.sum                               inst                      134086688
+    smsp__sass_thread_inst_executed_op_fmul_pred_on.sum                               inst                       16760836
+    smsp__sass_thread_inst_executed_op_fp16_pred_on.sum                               inst                              0
+    smsp__sass_thread_inst_executed_op_fp32_pred_on.sum                               inst                      150847524
+    smsp__sass_thread_inst_executed_op_fp64_pred_on.sum                               inst                              0
+    smsp__sass_thread_inst_executed_op_hadd_pred_on.sum                               inst                              0
+    smsp__sass_thread_inst_executed_op_hfma_pred_on.sum                               inst                              0
+    smsp__sass_thread_inst_executed_op_hmul_pred_on.sum                               inst                              0
+    smsp__sass_thread_inst_executed_op_integer_pred_on.sum                            inst                      184467476
+    smsp__sass_thread_inst_executed_op_inter_thread_communication_pred_on.            inst                              0
+    sum                                                                                                                  
+    smsp__sass_thread_inst_executed_op_memory_pred_on.sum                             inst                      167608360
+    smsp__sass_thread_inst_executed_op_misc_pred_on.sum                               inst                      100646916
+    smsp__sass_thread_inst_executed_ops_dadd_dmul_dfma_pred_on.avg.pct_of_               %                              0
+    peak_sustained_elapsed                                                                                               
+    smsp__sass_thread_inst_executed_ops_fadd_fmul_ffma_pred_on.avg.pct_of_               %                           4.70
+    peak_sustained_elapsed                                                                                               
+    smsp__sass_thread_inst_executed_ops_hadd_hmul_hfma_pred_on.avg.pct_of_               %                              0
+    peak_sustained_elapsed                                                                                               
+    smsp__thread_inst_executed_per_inst_executed.pct                                     %                          99.97
+    smsp__thread_inst_executed_per_inst_executed.ratio                                                              31.99
+    smsp__warp_issue_stalled_barrier_per_warp_active.pct                                 %                              0
+    smsp__warp_issue_stalled_dispatch_stall_per_warp_active.pct                          %                           0.38
+    smsp__warp_issue_stalled_drain_per_warp_active.pct                                   %                           1.73
+    smsp__warp_issue_stalled_imc_miss_per_warp_active.pct                                %                           0.23
+    smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct                         %                          78.73
+    smsp__warp_issue_stalled_math_pipe_throttle_per_warp_active.pct                      %                           0.14
+    smsp__warp_issue_stalled_membar_per_warp_active.pct                                  %                              0
+    smsp__warp_issue_stalled_mio_throttle_per_warp_active.pct                            %                           1.94
+    smsp__warp_issue_stalled_misc_per_warp_active.pct                                    %                           0.00
+    smsp__warp_issue_stalled_no_instruction_per_warp_active.pct                          %                           0.42
+    smsp__warp_issue_stalled_not_selected_per_warp_active.pct                            %                           1.36
+    smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct                        %                           2.06
+    smsp__warp_issue_stalled_sleeping_per_warp_active.pct                                %                              0
+    smsp__warp_issue_stalled_tex_throttle_per_warp_active.pct                            %                              0
+    smsp__warp_issue_stalled_wait_per_warp_active.pct                                    %                           6.05
+    smsp__warps_eligible.sum.per_cycle_active                                         warp                         118.72
+    ---------------------------------------------------------------------- --------------- ------------------------------
+
